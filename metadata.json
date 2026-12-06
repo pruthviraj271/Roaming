@@ -1,0 +1,6 @@
+{
+  "name": "Smart AI Travel Companion",
+  "description": "Worldwide multi-agent AI travel ecosystem with Master Travel Commander, nine specialized agents, live Google Maps navigation, total-cost hotel intelligence, multilingual voice translation, itineraries, expenses, offline sync, and safety assistance.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
